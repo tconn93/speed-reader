@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1783453681271,
+  "projectRoot": "/mnt/c/Users/tyler/projects/speed-reader",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": {
+      "defaultBranch": "main",
+      "branchingStrategy": null
+    }
+  },
+  "customNotes": [],
+  "directoryMap": {},
+  "hotPaths": [
+    {
+      "path": "js/app.js",
+      "accessCount": 5,
+      "lastAccessed": 1783454088850,
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "accessCount": 2,
+      "lastAccessed": 1783453961666,
+      "type": "file"
+    },
+    {
+      "path": "index.html",
+      "accessCount": 2,
+      "lastAccessed": 1783454843983,
+      "type": "file"
+    },
+    {
+      "path": "css/style.css",
+      "accessCount": 1,
+      "lastAccessed": 1783453898997,
+      "type": "file"
+    },
+    {
+      "path": "screenshot.png",
+      "accessCount": 1,
+      "lastAccessed": 1783454315137,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

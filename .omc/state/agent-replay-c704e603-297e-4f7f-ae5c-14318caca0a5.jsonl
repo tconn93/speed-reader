@@ -1,0 +1,2 @@
+{"t":0,"agent":"system","event":"skill_invoked","skill_name":"agent-browser"}
+{"t":0,"agent":"abdd302","agent_type":"unknown","event":"agent_stop","success":true,"duration_ms":0}

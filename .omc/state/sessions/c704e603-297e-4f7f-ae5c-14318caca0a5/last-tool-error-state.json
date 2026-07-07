@@ -1,0 +1,7 @@
+{
+  "tool_name": "Read",
+  "tool_input_preview": "{\"file_path\":\"/mnt/c/Users/tyler/projects/speed-reader\"}",
+  "error": "EISDIR: illegal operation on a directory, read '/mnt/c/Users/tyler/projects/speed-reader'",
+  "timestamp": "2026-07-07T19:49:27.128Z",
+  "retry_count": 1
+}
